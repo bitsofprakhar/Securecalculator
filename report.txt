@@ -1,0 +1,6 @@
+
+===== ANALYTICS REPORT =====
+
+Total Calculations : 2
+Total Errors       : 1
+Most Common Error  : DivisionByZeroError
